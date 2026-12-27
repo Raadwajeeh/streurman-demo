@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1055 1080">
+  <defs>
+    <path id="a" d="M475 20H582L862 845C885 912 897 955 925 985C950 1013 988 1029 1033 1033V1064H637V1033C700 1029 752 1015 752 965C752 938 742 912 735 890L522 212L305 915C288 978 318 1029 414 1033V1064H22V1033C95 1028 140 992 165 912z"/>
+    <path id="s" d="M800 238C772 266 744 274 705 273C625 271 555 246 460 245C250 247 118 330 118 420C118 500 205 556 345 598L590 672C655 694 693 730 693 775C693 840 590 890 440 890C290 890 180 832 75 730L58 735L97 955H117C145 920 175 908 215 908C300 909 390 933 490 933C610 933 690 908 735 896C785 884 832 874 865 848C897 823 922 785 922 745C922 680 872 634 780 605L430 492C330 460 256 425 256 380C256 330 330 294 460 293C560 292 645 317 700 352C760 390 800 430 830 468L866 458L812 243z"/>
+    <!-- Hier ligt de A over de S; elders ligt de S over de A -->
+    <clipPath id="t"><path d="M340 200H522V240L505 330H340zM590 480H940V910H690z"/></clipPath>
+    <mask id="ma" maskUnits="userSpaceOnUse" x="0" y="0" width="1055" height="1080"><path fill="#fff" d="M0 0h1055v1080H0z"/><use href="#s" stroke="#000" stroke-width="26"/><path fill="#fff" d="M0 0h1055v1080H0z" clip-path="url(#t)"/></mask>
+    <mask id="ms" maskUnits="userSpaceOnUse" x="0" y="0" width="1055" height="1080"><path fill="#fff" d="M0 0h1055v1080H0z"/><g clip-path="url(#t)"><use href="#a" stroke="#000" stroke-width="26"/></g></mask>
+  </defs>
+  <use href="#a" fill="#fff" mask="url(#ma)"/>
+  <use href="#s" fill="#73e7fb" mask="url(#ms)"/>
+</svg>
